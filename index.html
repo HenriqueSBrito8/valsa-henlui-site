@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!--
+  ==========================================================================
+  VALSA HENLUI — Escola de Música & Arte
+  Arquivo: index.html
+  Descrição: Estrutura principal da landing page
+  Autor: Henrique Santana de Brito
+  Versão: 2.0.0
+  ==========================================================================
+-->
+
+<head>
+  <!-- ── Meta tags essenciais ── -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Valsa Henlui – Escola de Música & Arte em São Paulo. Cursos de violão, guitarra, saxofone, teclado, bateria, canto e muito mais. Para todas as idades!" />
+  <meta name="keywords" content="escola de música, São Paulo, violão, guitarra, saxofone, teclado, canto, Chácara Mafalda" />
+  <meta name="author" content="Valsa Henlui" />
+
+  <!-- ── Open Graph (compartilhamento em redes sociais) ── -->
+  <meta property="og:title" content="Valsa Henlui – Escola de Música & Arte" />
+  <meta property="og:description" content="Descubra o artista que existe em você. Cursos para todas as idades em São Paulo." />
+  <meta property="og:type" content="website" />
+
+  <title>Valsa Henlui – Escola de Música & Arte</title>
+
+  <!-- ── Google Fonts: Playfair Display (títulos) + Inter (corpo) ── -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- ── Folha de estilos principal ── -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════════════
+       NAVEGAÇÃO PRINCIPAL
+       Barra fixa no topo com logo, links e botão WhatsApp
+  ════════════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Menu principal">
+
+    <!-- Logo da escola — imagem real (img/logo-valsa.png) -->
+    <a href="#hero" class="nav-logo" aria-label="Valsa Henlui – página inicial">
+      <img
+        src="img/logo-valsa.png"
+        alt="Logo Valsa Henlui – Escola de Música e Artes"
+        class="nav-logo-img"
+        width="56"
+        height="56"
+      />
+    </a>
+
+    <!-- Links de navegação -->
+    <ul class="nav-links" role="list">
+      <li><a href="#hero">Início</a></li>
+      <li><a href="#cursos">Cursos</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+
+    <!-- Botão de contato via WhatsApp -->
+    <a
+      href="https://wa.me/5511989762407?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20cursos%20da%20Valsa%20Henlui."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn-wa-nav"
+      aria-label="Fale conosco no WhatsApp"
+    >
+      <!-- Ícone SVG do WhatsApp -->
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+        <path d="M12 0C5.373 0 0 5.373 0 12c0 2.132.558 4.13 1.533 5.864L.057 23.867c-.078.327.218.618.543.531l6.09-1.601C8.128 23.504 10.024 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.882 0-3.652-.514-5.168-1.408l-.371-.219-3.831 1.007 1.023-3.736-.239-.381C2.538 15.73 2 13.932 2 12 2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+      </svg>
+      WhatsApp
+    </a>
+  </nav><!-- /nav -->
+
+
+  <!-- ════════════════════════════════════════════════
+       SEÇÃO HERO
+       Apresentação principal com foto de fundo,
+       
+  ════════════════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-label="Apresentação">
+
+    <!-- Imagem de fundo  -->
+    <div class="hero-bg" aria-hidden="true"></div>
+
+    
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <!-- Container das notas musicais animadas segue js  -->
+    <div class="hero-notes" id="heroNotes" aria-hidden="true"></div>
+
+    <!-- Conteúdo central do hero -->
+    <div class="hero-content">
+      <p class="hero-eyebrow">Escola de Música &amp; Arte</p>
+
+      <h1>Valsa <span>Henlui</span></h1>
+
+      <p class="hero-desc">
+        Descubra o artista que existe em você. Aulas para todas as idades
+        com professores apaixonados e metodologia que transforma iniciantes
+        em músicos.
+      </p>
+
+      <!-- Botões de ação principal -->
+      <div class="hero-btns">
+
+        <!-- Abrir whatsapp com mensagem definida  -->
+        <a
+          href="https://wa.me/5511989762407?text=Olá!%20Gostaria%20de%20me%20matricular%20na%20Valsa%20Henlui."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-green"
+          aria-label="Matricule-se via WhatsApp"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.132.558 4.13 1.533 5.864L.057 23.867c-.078.327.218.618.543.531l6.09-1.601C8.128 23.504 10.024 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.882 0-3.652-.514-5.168-1.408l-.371-.219-3.831 1.007 1.023-3.736-.239-.381C2.538 15.73 2 13.932 2 12 2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+          </svg>
+          Matricule-se Agora
+        </a>
+
+        <!-- rola para a seção de cursos -->
+        <a href="#cursos" class="btn-outline">Ver Cursos</a>
+
+      </div><!-- /hero-btns -->
+    </div><!-- /hero-content -->
+
+    <!-- Scroll animado -->
+    <div class="scroll-arrow" aria-hidden="true">↓</div>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════
+       SEÇÃO CURSOS
+       lista de cursos disponíveis e link para WhatsApp
+  ════════════════════════════════════════════════ -->
+  <section id="cursos" aria-labelledby="cursos-titulo">
+
+    <!-- Cabeçalho da seção -->
+    <div class="cursos-header reveal">
+      <p class="sec-label">Nossos Cursos</p>
+      <h2 class="sec-title" id="cursos-titulo">Encontre seu <span>instrumento</span></h2>
+      <p class="sec-sub">
+        Oferecemos uma ampla variedade de cursos para todos os níveis,
+        do iniciante ao avançado, com professores qualificados.
+      </p>
+    </div>
+
+    <!-- ── Linha 1: Categorias principais ── -->
+    <div class="cat-grid">
+
+      <!-- Card: Instrumentos de Corda -->
+      <article class="cat-card reveal" aria-label="Instrumentos de Corda">
+        <div class="cat-img">
+          <img
+            src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=600&q=80"
+            alt="Instrumentos de corda: violão, violino e violoncelo"
+            loading="lazy"
+          />
+          <div class="cat-img-overlay" aria-hidden="true"></div>
+          <h3 class="cat-img-title">Instrumentos de Corda</h3>
+        </div>
+        <div class="cat-body">
+          <ul class="cat-list" aria-label="Cursos disponíveis">
+            <li>Curso de Banjo</li>
+            <li>Curso de Violão</li>
+            <li>Curso de Violoncelo</li>
+            <li>Curso de Contrabaixo</li>
+            <li>Curso de Viola de Arco</li>
+            <li>Curso de Violino</li>
+            <li>Curso de Guitarra</li>
+            <li>Curso de Viola Caipira</li>
+            <li>Curso de Cavaquinho</li>
+          </ul>
+          <a
+            href="https://wa.me/5511989762407?text=Olá!%20Tenho%20interesse%20nos%20cursos%20de%20Instrumentos%20de%20Corda."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cat-link"
+          >Saiba mais →</a>
+        </div>
+      </article><!-- /corda -->
+
+      <!-- Card: Instrumentos de Sopro -->
+      <article class="cat-card reveal" aria-label="Instrumentos de Sopro">
+        <div class="cat-img">
+          <img
+            src="https://images.unsplash.com/photo-1445985543470-41fba5c3144a?w=600&q=80"
+            alt="Saxofone dourado iluminado em fundo escuro"
+            loading="lazy"
+          />
+          <div class="cat-img-overlay" aria-hidden="true"></div>
+          <h3 class="cat-img-title">Instrumentos de Sopro</h3>
+        </div>
+        <div class="cat-body">
+          <ul class="cat-list" aria-label="Cursos disponíveis">
+            <li>Curso de Flauta Doce</li>
+            <li>Curso de Clarinete</li>
+            <li>Curso de Saxofone</li>
+          </ul>
+          <a
+            href="https://wa.me/5511989762407?text=Olá!%20Tenho%20interesse%20nos%20cursos%20de%20Instrumentos%20de%20Sopro."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cat-link"
+          >Saiba mais →</a>
+        </div>
+      </article><!-- /sopro -->
+
+      <!-- Card: Instrumentos de Teclas -->
+      <article class="cat-card reveal" aria-label="Instrumentos de Teclas">
+        <div class="cat-img">
+          <img
+            src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=600&q=80"
+            alt="Teclado musical em estúdio com iluminação azul"
+            loading="lazy"
+          />
+          <div class="cat-img-overlay" aria-hidden="true"></div>
+          <h3 class="cat-img-title">Instrumentos de Teclas</h3>
+        </div>
+        <div class="cat-body">
+          <ul class="cat-list" aria-label="Cursos disponíveis">
+            <li>Curso de Teclado</li>
+          </ul>
+          <a
+            href="https://wa.me/5511989762407?text=Olá!%20Tenho%20interesse%20no%20Curso%20de%20Teclado."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cat-link"
+          >Saiba mais →</a>
+        </div>
+      </article><!-- /teclas -->
+
+    </div><!-- /cat-grid linha 1 -->
+
+    <!-- ── Linha 2: Categorias complementares ── -->
+    <div class="cat-grid-2">
+
+      <!-- Card: Percussão -->
+      <article class="cat-card reveal" aria-label="Percussão">
+        <div class="cat-img cat-img--sm">
+          <img
+            src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?w=600&q=80"
+            alt="Bateria em estúdio de música"
+            loading="lazy"
+          />
+          <div class="cat-img-overlay" aria-hidden="true"></div>
+          <h3 class="cat-img-title">Percussão</h3>
+        </div>
+        <div class="cat-body">
+          <ul class="cat-list" aria-label="Cursos disponíveis">
+            <li>Curso de Bateria Infantil</li>
+          </ul>
+          <a
+            href="https://wa.me/5511989762407?text=Olá!%20Tenho%20interesse%20no%20Curso%20de%20Bateria%20Infantil."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cat-link"
+          >Saiba mais →</a>
+        </div>
+      </article><!-- /percussao -->
+
+      <!-- Card: Musicalização Infantil -->
+      <article class="cat-card reveal" aria-label="Musicalização Infantil">
+        <div class="cat-img cat-img--sm">
+          <img
+            src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&q=80"
+            alt="Criança aprendendo música com alegria"
+            loading="lazy"
+          />
+          <div class="cat-img-overlay" aria-hidden="true"></div>
+          <h3 class="cat-img-title">Musicalização Infantil</h3>
+        </div>
+        <div class="cat-body">
+          <ul class="cat-list" aria-label="Cursos disponíveis">
+            <li>Musicalização Infantil</li>
+          </ul>
+          <a
+            href="https://wa.me/5511989762407?text=Olá!%20Tenho%20interesse%20na%20Musicalização%20Infantil."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cat-link"
+          >Saiba mais →</a>
+        </div>
+      </article><!-- /musicalizacao -->
+
+      <!-- Card: Técnica Vocal / Canto -->
+      <article class="cat-card reveal" aria-label="Técnica Vocal">
+        <div class="cat-img cat-img--sm">
+          <img
+            src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600&q=80"
+            alt="Cantora se apresentando no palco"
+            loading="lazy"
+          />
+          <div class="cat-img-overlay" aria-hidden="true"></div>
+          <h3 class="cat-img-title">Técnica Vocal</h3>
+        </div>
+        <div class="cat-body">
+          <ul class="cat-list" aria-label="Cursos disponíveis">
+            <li>Curso de Canto</li>
+          </ul>
+          <a
+            href="https://wa.me/5511989762407?text=Olá!%20Tenho%20interesse%20no%20Curso%20de%20Canto."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cat-link"
+          >Saiba mais →</a>
+        </div>
+      </article><!-- /vocal -->
+
+    </div><!-- /cat-grid linha 2 -->
+
+  </section><!-- /cursos -->
+
+
+  <!-- ════════════════════════════════════════════════
+       SEÇÃO SOBRE NÓS
+       Apresentação institucional com fundo gradiente
+       azul/roxo/rosa e cards de diferenciais
+  ════════════════════════════════════════════════ -->
+  <section id="sobre" aria-labelledby="sobre-titulo">
+    <div class="sobre-inner">
+
+      <!-- Coluna esquerda: texto institucional -->
+      <div class="reveal">
+        <p class="sobre-label">Sobre Nós</p>
+        <h2 class="sobre-title" id="sobre-titulo">
+          Onde a música <span>ganha vida</span>
+        </h2>
+        <p class="sobre-text">
+          A Valsa Henlui é uma escola de música e arte dedicada a despertar
+          o talento musical de cada aluno. Com uma abordagem acolhedora e
+          personalizada, proporcionamos um ambiente onde aprender música é
+          uma experiência transformadora.
+        </p>
+        <p class="sobre-text">
+          Localizada na Chácara Mafalda, em São Paulo, oferecemos cursos de
+          instrumentos de corda, sopro, teclas, percussão, além de
+          musicalização infantil e canto. Venha fazer parte da nossa família
+          musical!
+        </p>
+      </div>
+
+      <!-- Coluna direita: grid de diferenciais -->
+      <div class="sobre-cards reveal" role="list" aria-label="Nossos diferenciais">
+
+        <!-- Diferencial 1: Variedade de cursos -->
+        <div class="sobre-card" role="listitem">
+          <div class="sobre-card-icon" aria-hidden="true">
+            <!-- Ícone de nota musical -->
+            <svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+          </div>
+          <h4>20+ Cursos</h4>
+          <p>Ampla variedade de instrumentos e estilos musicais</p>
+        </div>
+
+        <!-- Diferencial 2: Atendimento a todas as idades -->
+        <div class="sobre-card" role="listitem">
+          <div class="sobre-card-icon" aria-hidden="true">
+            <!-- Ícone de grupo de pessoas -->
+            <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          </div>
+          <h4>Todas as Idades</h4>
+          <p>Do infantil ao adulto, todos são bem-vindos</p>
+        </div>
+
+        <!-- Diferencial 3: Aulas individuais e personalizadas -->
+        <div class="sobre-card" role="listitem">
+          <div class="sobre-card-icon" aria-hidden="true">
+            <!-- Ícone de check/aprovação -->
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          </div>
+          <h4>Aulas Individuais</h4>
+          <p>Aulas focadas em cada aluno, respeitando seu ritmo e potencial</p>
+        </div>
+
+        <!-- Diferencial 4: Experiência e tradição -->
+        <div class="sobre-card" role="listitem">
+          <div class="sobre-card-icon" aria-hidden="true">
+            <!-- Ícone de coração -->
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </div>
+          <h4>Com Amor pela Música</h4>
+          <p>Décadas de experiência transformando vidas através da música</p>
+        </div>
+
+      </div><!-- /sobre-cards -->
+    </div><!-- /sobre-inner -->
+  </section><!-- /sobre -->
+
+
+  <!-- ════════════════════════════════════════════════
+       SEÇÃO CONTATO
+       Mapa do Google + informações de endereço,
+       telefone, horário e card de agendamento
+  ════════════════════════════════════════════════ -->
+  <section id="contato" aria-labelledby="contato-titulo">
+
+    <!-- Cabeçalho da seção -->
+    <div class="contato-header reveal">
+      <p class="sec-label">Contato</p>
+      <h2 class="sec-title" id="contato-titulo">Venha nos <span>visitar</span></h2>
+      <p class="contato-sub">
+        Estamos prontos para ajudá-lo a iniciar sua jornada musical.
+        Entre em contato e agende uma aula experimental!
+      </p>
+    </div>
+
+    <!-- Grid: mapa + informações de contato -->
+    <div class="contato-grid">
+
+      <!-- Mapa do Google Maps incorporado -->
+      <div class="map-wrap reveal">
+        <!-- Link para abrir o endereço exato no Google Maps em nova aba -->
+        <a
+          href="https://www.google.com/maps/search/Rua+Gomes,+222,+Chácara+Mafalda,+São+Paulo,+SP,+03373-120"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="map-open-link"
+          aria-label="Abrir localização no Google Maps"
+        >🗺 Abrir no Maps ↗</a>
+
+        <!--
+          Iframe do Google Maps
+          Endereço: Rua Gomes, 222 – Chácara Mafalda, São Paulo – SP, CEP 03373-120
+          Coordenadas aproximadas: lat -23.5665, lng -46.5487
+        -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.9!2d-46.5513!3d-23.5665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5c9b6d5b3f9d%3A0x0!2sR.+Gomes%2C+222+-+Ch%C3%A1cara+Mafalda%2C+S%C3%A3o+Paulo+-+SP%2C+03373-120!5e0!3m2!1spt-BR!2sbr!4v1700000000001!5m2!1spt-BR!2sbr"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Localização da Valsa Henlui – R. Gomes, 222, Chácara Mafalda, SP"
+        ></iframe>
+      </div><!-- /map-wrap -->
+
+      <!-- Informações de contato e card de agendamento -->
+      <div class="contato-info reveal">
+
+        <!-- Card: Endereço físico -->
+        <div class="info-card">
+          <div class="info-icon info-icon--blue" aria-hidden="true">📍</div>
+          <div class="info-text">
+            <h4>Endereço</h4>
+            <address>
+              R. Gomes, 222 – Chácara Mafalda<br />
+              São Paulo – SP, 03373-120
+            </address>
+          </div>
+        </div>
+
+        <!-- Card: Telefone / WhatsApp -->
+        <div class="info-card">
+          <div class="info-icon info-icon--pink" aria-hidden="true">📱</div>
+          <div class="info-text">
+            <h4>Telefone / WhatsApp</h4>
+            <p>
+              <a href="tel:+5511989762407" aria-label="Ligar para Valsa Henlui">
+                (11) 98976-2407
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Card: Horário de funcionamento -->
+        <div class="info-card">
+          <div class="info-icon info-icon--gray" aria-hidden="true">🕐</div>
+          <div class="info-text">
+            <h4>Horário de Funcionamento</h4>
+            <p>Segunda a Sexta: 9h às 21h<br />Sábado: 9h às 17h</p>
+          </div>
+        </div>
+
+        <!-- Card de destaque: agendamento de aula experimental -->
+        <div class="agenda-card">
+          <h3>Agende sua aula experimental!</h3>
+          <p>Entre em contato pelo WhatsApp e comece sua jornada musical hoje mesmo.</p>
+          <a
+            href="https://wa.me/5511989762407?text=Olá!%20Gostaria%20de%20agendar%20uma%20aula%20experimental%20na%20Valsa%20Henlui."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-wa-agenda"
+            aria-label="Agendar aula experimental via WhatsApp"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+              <path d="M12 0C5.373 0 0 5.373 0 12c0 2.132.558 4.13 1.533 5.864L.057 23.867c-.078.327.218.618.543.531l6.09-1.601C8.128 23.504 10.024 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.882 0-3.652-.514-5.168-1.408l-.371-.219-3.831 1.007 1.023-3.736-.239-.381C2.538 15.73 2 13.932 2 12 2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+            </svg>
+            (11) 98976-2407
+          </a>
+        </div><!-- /agenda-card -->
+
+      </div><!-- /contato-info -->
+    </div><!-- /contato-grid -->
+
+  </section><!-- /contato -->
+
+
+  <!-- ════════════════════════════════════════════════
+       RODAPÉ
+       Informações de copyright e branding
+  ════════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="footer-brand">
+      <!-- Logo real no rodapé com versão menor -->
+      <img
+        src="img/logo-valsa.png"
+        alt="Logo Valsa Henlui"
+        class="footer-logo-img"
+        width="64"
+        height="64"
+      />
+      <div>
+        <p class="footer-logo-name">Valsa <span>Henlui</span></p>
+        <p class="footer-tagline">Escola de Música &amp; Artes · São Paulo, SP</p>
+      </div>
+    </div>
+    <div class="footer-right">
+      <p>© <span id="footer-year">2025</span> Valsa Henlui</p>
+      <p>Todos os direitos reservados</p>
+    </div>
+  </footer><!-- /footer -->
+
+
+  <!-- ════════════════════════════════════════════════
+       BOTÃO FLUTUANTE DO WHATSAPP
+       Fixo no canto inferior direito da tela,
+       visível em todas as seções
+  ════════════════════════════════════════════════ -->
+  <a
+    href="https://wa.me/5511989762407?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20cursos%20da%20Valsa%20Henlui."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Abrir conversa no WhatsApp"
+    title="Fale conosco no WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.132.558 4.13 1.533 5.864L.057 23.867c-.078.327.218.618.543.531l6.09-1.601C8.128 23.504 10.024 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.882 0-3.652-.514-5.168-1.408l-.371-.219-3.831 1.007 1.023-3.736-.239-.381C2.538 15.73 2 13.932 2 12 2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+    </svg>
+  </a><!-- /wa-float -->
+
+
+  <!-- ── Script principal (carregado ao final para não bloquear o HTML) ── -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

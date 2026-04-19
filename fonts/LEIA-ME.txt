@@ -1,0 +1,20 @@
+INSTRUÇÃO — PASTA DE FONTES
+===========================
+
+Cole o arquivo  Zoika.ttf  nesta pasta.
+
+Após colocar o arquivo aqui, a estrutura deve ficar assim:
+
+  valsa-henlui/
+  ├── fonts/
+  │   └── Zoika.ttf        ← aqui
+  ├── css/
+  │   └── style.css
+  ├── js/
+  │   └── main.js
+  └── index.html
+
+O CSS já está configurado para carregar a fonte automaticamente
+via @font-face com o caminho  ../fonts/Zoika.ttf
+
+Nenhuma outra alteração é necessária.
